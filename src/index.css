@@ -3,5 +3,11 @@
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
 @import '@fontsource-variable/inter';
+@plugin "daisyui" {
+  themes:
+    all,
+    silk --default,
+    black --prefersdark;
+}
 
-@custom-variant dark (&:is(.dark *));
+@custom-variant dark (&:where([data-theme=black], [data-theme=black] *));

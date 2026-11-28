@@ -1,12 +1,13 @@
-import Breadcrumbs from '../../components/Breadcrumbs.jsx';
+import '../Home/Home.css';
+import { useState } from 'react';
 
 export const Home = () => {
+  const [blogs, setBlogs] = useState([]);
+
   return (
     <>
       <div>
-        <div id="Header">
-          <Breadcrumbs />
-        </div>
+        
       </div>
     </>
   );
