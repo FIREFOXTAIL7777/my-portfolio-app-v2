@@ -11,3 +11,11 @@
 }
 
 @custom-variant dark (&:where([data-theme=black], [data-theme=black] *));
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 80px;
+}

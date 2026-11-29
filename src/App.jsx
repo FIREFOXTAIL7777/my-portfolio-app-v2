@@ -1,17 +1,31 @@
-import { Home } from './Pages/Home/Home';
+import { Routes, Route } from 'react-router';
+
 import { Header } from './components/Header';
+import { Portfolio } from './Pages/Portfolio/Portfolio';
+import { Blogs } from './Pages/Blog/Blogs';
 import { Footer } from './components/Footer';
-import { Services } from './Pages/Services/Services';
+
+import { Modal } from './components/Modal';
+import PlatformerVideo from './assets/videos/PlatformerVideo.mp4';
+import WebVideo from './assets/videos/WebVideo.mp4';
+import WhackamoleVideo from './assets/videos/WhackamoleVideo.mp4';
 
 import './App.css';
 
 function App() {
   return (
     <>
-      <Header>
-        <Home />
-        <Services />
-      </Header>
+      <Header />
+
+      <Routes>
+        <Route path="/" element={<Portfolio />} />
+        <Route path="/Blogs" element={<Blogs />} />
+      </Routes>
+
+      <Modal video={PlatformerVideo} id={'PlatformerVideo'} />
+      <Modal video={WebVideo} id={'WebVideo'} />
+      <Modal video={WhackamoleVideo} id={'WhackamoleVideo'} />
+
       <Footer />
     </>
   );

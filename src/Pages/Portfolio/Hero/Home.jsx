@@ -1,4 +1,4 @@
-import '../Home/Home.css';
+import './Home.css';
 import { Hero } from './Hero';
 
 export const Home = () => {
