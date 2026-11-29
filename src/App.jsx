@@ -1,16 +1,18 @@
-import { Routes, Route } from 'react-router';
 import { Home } from './Pages/Home/Home';
 import { Header } from './components/Header';
+import { Footer } from './components/Footer';
+import { Services } from './Pages/Services/Services';
 
 import './App.css';
 
 function App() {
   return (
     <>
-      <Header />
-      <Routes>
-        <Route path="/" element={<Home />} />
-      </Routes>
+      <Header>
+        <Home />
+        <Services />
+      </Header>
+      <Footer />
     </>
   );
 }

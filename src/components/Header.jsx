@@ -10,8 +10,8 @@ export const Header = ({ children }) => {
       />
       <div className="drawer-content flex flex-col">
         {/* Navbar */}
-        <div className="navbar bg-base-300 w-full">
-          <div className="mx-2 flex-1 px-2">
+        <div className="navbar bg-base-300 w-full flex items-center justify-between relative">
+          <div className="mx-2 px-2">
             <svg
               className="w-30 h-auto fill-current"
               viewBox="0 0 71 27"
@@ -25,43 +25,51 @@ export const Header = ({ children }) => {
               </g>
             </svg>
           </div>
-          <div className="hidden flex-none lg:block">
-            <ul className="menu menu-horizontal flex items-center justify-center text-lg ">
+          <div className="hidden flex-none absolute left-1/2 -translate-x-1/2 lg:flex ld:flex-col">
+            <ul className="menu menu-horizontal text-lg ">
               {/* Navbar menu content here */}
               <li>
-                <a>Navbar Item 1</a>
+                <a href="#Hero">Home</a>
               </li>
               <li>
-                <a>Navbar Item 2</a>
+                <a href="#Services">Services</a>
+              </li>
+              <li>
+                <a href="/About">About</a>
+              </li>
+              <li>
+                <a href="/Contact">Contact</a>
               </li>
             </ul>
           </div>
-          <ThemeSwitch />
-          <div className="flex-none lg:hidden">
-            <label
-              htmlFor="my-drawer-2"
-              aria-label="open sidebar"
-              className="btn btn-square btn-ghost drawer-button"
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                fill="none"
-                viewBox="0 0 24 24"
-                className="inline-block h-6 w-6 stroke-current"
+
+          <div className="flex space-x-3">
+            <ThemeSwitch />
+            <div className="flex-none lg:hidden">
+              <label
+                htmlFor="my-drawer-2"
+                aria-label="open sidebar"
+                className="btn btn-square btn-ghost drawer-button"
               >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth="2"
-                  d="M4 6h16M4 12h16M4 18h16"
-                ></path>
-              </svg>
-            </label>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  className="inline-block h-10 w-10 stroke-current"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="2"
+                    d="M4 6h16M4 12h16M4 18h16"
+                  ></path>
+                </svg>
+              </label>
+            </div>
           </div>
         </div>
         {/* Page content here */}
         {children}
-        Content
       </div>
       <div className="drawer-side">
         <label
@@ -72,10 +80,16 @@ export const Header = ({ children }) => {
         <ul className="menu bg-base-200 min-h-full w-80 p-4">
           {/* Sidebar content here */}
           <li>
-            <a>Sidebar Item 1</a>
+            <a href="#Hero">Home</a>
           </li>
           <li>
-            <a>Sidebar Item 2</a>
+            <a href="#Services">Services</a>
+          </li>
+          <li>
+            <a href="/About">About</a>
+          </li>
+          <li>
+            <a href="/Contact">Contact</a>
           </li>
         </ul>
       </div>

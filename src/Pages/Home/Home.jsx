@@ -1,14 +1,10 @@
 import '../Home/Home.css';
-import { useState } from 'react';
+import { Hero } from './Hero';
 
 export const Home = () => {
-  const [blogs, setBlogs] = useState([]);
-
   return (
     <>
-      <div>
-        
-      </div>
+      <Hero />
     </>
   );
 };
