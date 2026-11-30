@@ -1,12 +1,17 @@
 import { Link } from 'react-router';
 import { ThemeSwitch } from './ThemeSwitch';
+import { useState } from 'react';
 
 export const Header = () => {
+  const [isOpen, setIsOpen] = useState(false);
+
   return (
     <div className="drawer drawer-end">
       <input
         id="my-drawer-2"
         type="checkbox"
+        checked={isOpen}
+        onChange={(e) => setIsOpen(e.target.checked)}
         className="drawer-toggle lg:hidden"
       />
       <div className="drawer-content flex flex-col">
@@ -82,16 +87,24 @@ export const Header = () => {
         <ul className="menu bg-base-200 min-h-full w-80 p-4">
           {/* Sidebar content here */}
           <li>
-            <Link to="/">Home</Link>
+            <Link to="/" onClick={() => setIsOpen(false)}>
+              Home
+            </Link>
           </li>
           <li>
-            <a href="#Services">Services</a>
+            <a onClick={() => setIsOpen(false)} href="#Services">
+              Services
+            </a>
           </li>
           <li>
-            <Link to="/Blogs">Blog</Link>
+            <Link to="/Blogs" onClick={() => setIsOpen(false)}>
+              Blog
+            </Link>
           </li>
           <li>
-            <a href="#Contact">Contact</a>
+            <a href="#Contact" onClick={() => setIsOpen(false)}>
+              Contact
+            </a>
           </li>
         </ul>
       </div>
