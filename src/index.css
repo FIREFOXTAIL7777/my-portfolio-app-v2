@@ -1,11 +1,11 @@
 @import 'tailwindcss';
-@import '@heroui/styles';
+/* @import '@heroui/styles'; */
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
+@import 'devicon/devicon.min.css';
 @import '@fontsource-variable/inter';
 @plugin "daisyui" {
   themes:
-    all,
     silk --default,
     black --prefersdark;
 }

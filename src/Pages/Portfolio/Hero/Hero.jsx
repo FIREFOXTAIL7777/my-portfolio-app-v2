@@ -9,8 +9,8 @@ export const Hero = () => {
             excepturi exercitationem quasi. In deleniti eaque aut repudiandae et
             a id nisi.
           </p>
-          <div className="aura aura-glow">
-            <button className="btn">Get Started</button>
+          <div className="aura aura-dual aura-xl ">
+            <button className="btn btn-wide btn-soft ">Get Started</button>
           </div>
         </div>
       </div>

@@ -1,7 +1,7 @@
-import { Card } from './Card';
-import PlatformerImage from '../../../assets/Platformer_Demo.png';
-import WebImage from '../../../assets/Web Dev.png';
-import WhackamoleImage from '../../../assets/whack-a-mole.png';
+import { Card } from '@/Pages/Portfolio/Services/Card';
+import PlatformerImage from '../assets/Platformer_Demo.png';
+import WebImage from '../assets/Web Dev.png';
+import WhackamoleImage from '../assets/whack-a-mole.png';
 
 export const Carousel = () => {
   return (

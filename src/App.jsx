@@ -5,6 +5,7 @@ import { Portfolio } from './Pages/Portfolio/Portfolio';
 import { Blogs } from './Pages/Blog/Blogs';
 import { Footer } from './components/Footer';
 
+import { BottomGradientOverlay } from './components/BottomGradientOverlay.jsx';
 import { Modal } from './components/Modal';
 import PlatformerVideo from './assets/videos/PlatformerVideo.mp4';
 import WebVideo from './assets/videos/WebVideo.mp4';
@@ -21,6 +22,7 @@ function App() {
         <Route path="/" element={<Portfolio />} />
         <Route path="/Blogs" element={<Blogs />} />
       </Routes>
+      <BottomGradientOverlay />
 
       <Modal video={PlatformerVideo} id={'PlatformerVideo'} />
       <Modal video={WebVideo} id={'WebVideo'} />

@@ -16,7 +16,7 @@ export const Header = () => {
       />
       <div className="drawer-content flex flex-col">
         {/* Navbar */}
-        <div className="navbar bg-base-300 w-full flex items-center justify-between sticky md:relative lg:relative top-0 z-100">
+        <div className="navbar bg-base-300 w-full flex items-center justify-between sticky md:relative top-0 z-100">
           <div className="mx-2 px-2">
             <Link to="/">
               <svg
@@ -33,26 +33,25 @@ export const Header = () => {
               </svg>
             </Link>
           </div>
-          <div className="hidden flex-none absolute left-1/2 -translate-x-1/2 lg:flex ld:flex-col">
-            <ul className="menu menu-horizontal text-lg ">
-              {/* Navbar menu content here */}
-              <li>
-                <Link to="/">Home</Link>
-              </li>
-              <li>
-                <a href="#Services">Services</a>
-              </li>
-              <li>
-                <Link to="/Blogs">Blog</Link>
-              </li>
-              <li>
-                <a href="#Contact">Contact</a>
-              </li>
-            </ul>
-          </div>
 
           <div className="flex space-x-3">
-            <ThemeSwitch />
+            <div className="hidden flex-none lg:flex ld:flex-col">
+              <ul className="menu menu-horizontal text-lg ">
+                {/* Navbar menu content here */}
+                <li>
+                  <Link to="/">Home</Link>
+                </li>
+                <li>
+                  <Link to="/Blogs">Blog</Link>
+                </li>
+                <li>
+                  <a href="#Contact">Contact</a>
+                </li>
+              </ul>
+            </div>
+
+            <ThemeSwitch className={'not-lg:hidden'} />
+
             <div className="flex-none lg:hidden">
               <label
                 htmlFor="my-drawer-2"
@@ -86,15 +85,11 @@ export const Header = () => {
         ></label>
         <ul className="menu bg-base-200 min-h-full w-80 p-4">
           {/* Sidebar content here */}
+          <ThemeSwitch className={'self-end'} />
           <li>
             <Link to="/" onClick={() => setIsOpen(false)}>
               Home
             </Link>
-          </li>
-          <li>
-            <a onClick={() => setIsOpen(false)} href="#Services">
-              Services
-            </a>
           </li>
           <li>
             <Link to="/Blogs" onClick={() => setIsOpen(false)}>

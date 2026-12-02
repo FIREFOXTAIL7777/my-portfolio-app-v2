@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-export const ThemeSwitch = () => {
+export const ThemeSwitch = ({ className }) => {
   const [theme, setTheme] = useState(() => {
     return localStorage.getItem('theme') || 'silk';
   });
@@ -11,7 +11,7 @@ export const ThemeSwitch = () => {
   }, [theme]);
 
   return (
-    <label className="swap swap-rotate">
+    <label className={`swap swap-rotate ${className} `}>
       {/* this hidden checkbox controls the state */}
       <input
         type="checkbox"

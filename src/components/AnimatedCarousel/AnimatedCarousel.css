@@ -1,0 +1,34 @@
+@import 'tailwindcss';
+
+#carousel {
+  @apply my-[20%] mx-auto w-[80%] flex overflow-x-auto scrollbar-none;
+}
+
+#card {
+  @apply h-max py-10 px-0 text-6xl rounded-sm text-center flex items-center justify-center flex-[0_0_4em];
+}
+
+#brand-icon {
+  @apply w-30 h-30 flex items-center justify-center;
+}
+
+#group {
+  @apply flex items-center justify-center gap-8 animate-spin pr-8;
+}
+
+@theme {
+  --animate-spin: spin 20s infinite linear;
+
+  @keyframes spin {
+    from {
+      traslate: 0;
+    }
+    to {
+      translate: -100%;
+    }
+  }
+}
+
+#brand-divider {
+  @apply text-4xl;
+}

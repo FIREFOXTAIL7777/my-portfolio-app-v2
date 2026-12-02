@@ -21,33 +21,28 @@ export const Footer = () => {
           Providing reliable tech since 2026
         </p>
       </aside>
+
       <nav>
-        <h6 className="footer-title text-black dark:text-white">Services</h6>
-        <a className="link link-hover text-black dark:text-white">Branding</a>
-        <a className="link link-hover text-black dark:text-white">Design</a>
-        <a className="link link-hover text-black dark:text-white">Marketing</a>
-        <a className="link link-hover text-black dark:text-white">
-          Advertisement
-        </a>
+        <h6 className="footer-title">Services</h6>
+        <a className="link link-hover text-base-content">Branding</a>
+        <a className="link link-hover text-base-content">Design</a>
+        <a className="link link-hover text-base-content">Marketing</a>
+        <a className="link link-hover text-base-content">Advertisement</a>
       </nav>
+
       <nav>
-        <h6 className="footer-title text-black dark:text-white">Company</h6>
-        <a className="link link-hover text-black dark:text-white">About us</a>
-        <a className="link link-hover text-black dark:text-white">Contact</a>
-        <a className="link link-hover text-black dark:text-white">Jobs</a>
-        <a className="link link-hover text-black dark:text-white">Press kit</a>
+        <h6 className="footer-title">Company</h6>
+        <a className="link link-hover text-base-content">About us</a>
+        <a className="link link-hover text-base-content">Contact</a>
+        <a className="link link-hover text-base-content">Jobs</a>
+        <a className="link link-hover text-base-content">Press kit</a>
       </nav>
+
       <nav>
-        <h6 className="footer-title text-black dark:text-white">Legal</h6>
-        <a className="link link-hover text-black dark:text-white">
-          Terms of use
-        </a>
-        <a className="link link-hover text-black dark:text-white">
-          Privacy policy
-        </a>
-        <a className="link link-hover text-black dark:text-white">
-          Cookie policy
-        </a>
+        <h6 className="footer-title">Legal</h6>
+        <a className="link link-hover text-base-content">Terms of use</a>
+        <a className="link link-hover text-base-content">Privacy policy</a>
+        <a className="link link-hover text-base-content">Cookie policy</a>
       </nav>
     </footer>
   );
