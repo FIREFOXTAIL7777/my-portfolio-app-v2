@@ -85,7 +85,7 @@ export const Header = () => {
         ></label>
         <ul className="menu bg-base-200 min-h-full w-80 p-4">
           {/* Sidebar content here */}
-          <ThemeSwitch className={'self-end'} />
+          <ThemeSwitch className={'self-end mb-3'} />
           <li>
             <Link to="/" onClick={() => setIsOpen(false)}>
               Home

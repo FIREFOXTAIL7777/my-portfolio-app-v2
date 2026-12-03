@@ -16,7 +16,7 @@ import './App.css';
 
 function App() {
   return (
-    <>
+    <div className="bg-base-200">
       <Header />
 
       <Routes>
@@ -31,7 +31,7 @@ function App() {
       <Modal video={WhackamoleVideo} id={'WhackamoleVideo'} />
 
       <Footer />
-    </>
+    </div>
   );
 }
 

@@ -1,3 +1,5 @@
+import './Home.css';
+
 export const Hero = () => {
   return (
     <div id="Hero" className="hero bg-base-200 min-h-screen">
@@ -10,7 +12,9 @@ export const Hero = () => {
             a id nisi.
           </p>
           <div className="aura aura-dual aura-xl ">
-            <button className="btn btn-wide btn-soft ">Get Started</button>
+            <button className="btn btn-wide btn-soft bg-neutral border-none text-neutral-content ">
+              Get Started
+            </button>
           </div>
         </div>
       </div>

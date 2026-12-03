@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 
 export const ThemeSwitch = ({ className }) => {
   const [theme, setTheme] = useState(() => {
-    return localStorage.getItem('theme') || 'silk';
+    return localStorage.getItem('theme') || 'corporate';
   });
 
   useEffect(() => {
@@ -17,7 +17,7 @@ export const ThemeSwitch = ({ className }) => {
         type="checkbox"
         checked={theme === 'black'}
         onChange={(e) => {
-          return setTheme(e.target.checked ? 'black' : 'silk');
+          return setTheme(e.target.checked ? 'black' : 'corporate');
         }}
         className="theme-controller"
       />

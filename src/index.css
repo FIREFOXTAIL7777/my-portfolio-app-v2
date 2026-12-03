@@ -6,7 +6,7 @@
 @import '@fontsource-variable/inter';
 @plugin "daisyui" {
   themes:
-    silk --default,
+    corporate --default,
     black --prefersdark;
 }
 
