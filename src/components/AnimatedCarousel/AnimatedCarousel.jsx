@@ -20,6 +20,10 @@ export const AnimatedCarousel = () => {
         </div>
         <span id="brand-divider">•</span>
         <div id="card">
+          <i id="brand-icon" class="devicon-tailwindcss-original colored"></i>
+        </div>
+        <span id="brand-divider">•</span>
+        <div id="card">
           <i
             id="brand-icon"
             class="devicon-react-original-wordmark colored"
@@ -38,6 +42,7 @@ export const AnimatedCarousel = () => {
           <i id="brand-icon" class="devicon-godot-plain colored"></i>
         </div>
         <span id="brand-divider">•</span>
+
         <div id="card">
           <p className="text-5xl font-bold">GDSCRIPT</p>
         </div>
@@ -58,6 +63,10 @@ export const AnimatedCarousel = () => {
         <span id="brand-divider">•</span>
         <div id="card">
           <i id="brand-icon" class="devicon-css-plain colored"></i>
+        </div>
+        <span id="brand-divider">•</span>
+        <div id="card">
+          <i id="brand-icon" class="devicon-tailwindcss-original colored"></i>
         </div>
         <span id="brand-divider">•</span>
         <div id="card">

@@ -45,7 +45,7 @@ export const Header = () => {
                   <Link to="/Blogs">Blog</Link>
                 </li>
                 <li>
-                  <a href="#Contact">Contact</a>
+                  <a href="/Contact">Contact</a>
                 </li>
               </ul>
             </div>
@@ -97,7 +97,7 @@ export const Header = () => {
             </Link>
           </li>
           <li>
-            <a href="#Contact" onClick={() => setIsOpen(false)}>
+            <a href="/Contact" onClick={() => setIsOpen(false)}>
               Contact
             </a>
           </li>

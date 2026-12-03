@@ -1,9 +1,10 @@
 import { Routes, Route } from 'react-router';
 
 import { Header } from './components/Header';
+import { Footer } from './components/Footer';
 import { Portfolio } from './Pages/Portfolio/Portfolio';
 import { Blogs } from './Pages/Blog/Blogs';
-import { Footer } from './components/Footer';
+import { Contact } from './Pages/Contact/Contact';
 
 import { BottomGradientOverlay } from './components/BottomGradientOverlay.jsx';
 import { Modal } from './components/Modal';
@@ -21,6 +22,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Portfolio />} />
         <Route path="/Blogs" element={<Blogs />} />
+        <Route path="/Contact" element={<Contact />} />
       </Routes>
       <BottomGradientOverlay />
 
